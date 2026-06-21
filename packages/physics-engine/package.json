@@ -1,0 +1,22 @@
+{
+  "name": "@space-sandbox/physics-engine",
+  "version": "1.0.0",
+  "description": "Orbital mechanics and spacecraft physics engine for space sandbox",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build"
+  },
+  "dependencies": {
+    "@space-sandbox/universe-generator": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

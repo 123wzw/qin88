@@ -1,0 +1,19 @@
+{
+  "name": "@space-sandbox/universe-generator",
+  "version": "1.0.0",
+  "description": "Procedural universe generation module with deterministic coordinate-based seeding",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

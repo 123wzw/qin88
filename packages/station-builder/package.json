@@ -1,0 +1,22 @@
+{
+  "name": "@space-sandbox/station-builder",
+  "version": "1.0.0",
+  "description": "Space station construction module with structural integrity analysis",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@space-sandbox/universe-generator": "workspace:*"
+  }
+}

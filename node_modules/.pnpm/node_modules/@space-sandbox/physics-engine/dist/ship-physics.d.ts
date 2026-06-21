@@ -1,0 +1,23 @@
+import { Vec3 } from './vector3';
+import type { ShipState, ManeuverNode, HohmannTransfer } from './types';
+export declare function calculateDeltaV(specificImpulse: number, initialMass: number, finalMass: number): number;
+export declare function calculateRequiredFuelMass(specificImpulse: number, initialMass: number, deltaV: number): number;
+export declare function calculateFinalMass(specificImpulse: number, initialMass: number, deltaV: number): number;
+export declare function calculateFuelConsumptionRate(thrust: number, specificImpulse: number): number;
+export declare function calculateBurnDuration(thrust: number, specificImpulse: number, fuelMass: number): number;
+export declare function computeHohmannTransfer(r1: number, r2: number, gravitationalParameter: number): HohmannTransfer;
+export declare function computeBiellipticTransfer(r1: number, r2: number, rIntermediate: number, gravitationalParameter: number): {
+    deltaV1: number;
+    deltaV2: number;
+    deltaV3: number;
+    totalDeltaV: number;
+    transferTime: number;
+};
+export declare function computeOrbitalPlaneChange(v1: number, v2: number, inclinationChange: number): number;
+export declare function applyThrust(ship: ShipState, thrustDirection: Vec3, duration: number): ShipState;
+export declare function createManeuverNode(ship: ShipState, deltaV: Vec3, executionTime: number): ManeuverNode;
+export declare function executeManeuver(ship: ShipState, node: ManeuverNode): ShipState;
+export declare function calculateTsiolkovsky(specificImpulse: number, propellantMass: number, dryMass: number): number;
+export declare function calculateMassRatio(specificImpulse: number, deltaV: number): number;
+export declare function getOrbitalVelocity(radius: number, gravitationalParameter: number): number;
+export declare function getEscapeVelocity(radius: number, gravitationalParameter: number): number;

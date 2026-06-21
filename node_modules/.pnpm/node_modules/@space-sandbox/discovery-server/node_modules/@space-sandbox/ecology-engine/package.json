@@ -1,0 +1,22 @@
+{
+  "name": "@space-sandbox/ecology-engine",
+  "version": "1.0.0",
+  "description": "Lotka-Volterra ecosystem simulation engine for space sandbox",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build"
+  },
+  "dependencies": {
+    "@space-sandbox/universe-generator": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

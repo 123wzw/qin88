@@ -1,0 +1,38 @@
+{
+  "name": "@space-sandbox/discovery-server",
+  "version": "1.0.0",
+  "description": "Discovery server module for space sandbox game",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "start": "node dist/server.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "pg": "^8.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "socket.io": "^4.7.0",
+    "@space-sandbox/universe-generator": "workspace:*",
+    "@space-sandbox/ecology-engine": "workspace:*",
+    "jsonwebtoken": "^9.0.2",
+    "bcrypt": "^5.1.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/express": "^4.17.21",
+    "@types/pg": "^8.11.0",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.11.0",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/bcrypt": "^5.0.2",
+    "ts-node-dev": "^2.0.0"
+  }
+}
